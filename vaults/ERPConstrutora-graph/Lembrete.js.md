@@ -1,0 +1,22 @@
+---
+source_file: "backend/models/Lembrete.js"
+type: "code"
+community: "Community 2"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_2
+---
+
+# Lembrete.js
+
+## Connections
+- [[lembreteSchema]] - `contains` [EXTRACTED]
+- [[lembretes.js]] - `imports_from` [EXTRACTED]
+- [[mongoose]] - `imports_from` [EXTRACTED]
+- [[seed-demo.js]] - `imports_from` [EXTRACTED]
+- [[tenant.js]] - `imports_from` [EXTRACTED]
+- [[tenantPlugin()]] - `indirect_call` [INFERRED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_2

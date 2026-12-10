@@ -1,0 +1,17 @@
+---
+source_file: "back-end/models/HistoricoCusto.js"
+type: "code"
+community: "Community 60"
+location: "L3"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_60
+---
+
+# historicoCustoSchema
+
+## Connections
+- [[HistoricoCusto.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_60

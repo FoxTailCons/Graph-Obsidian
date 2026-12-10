@@ -1,0 +1,242 @@
+[2026-12-03T13:06:42.044Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 2760, v1.6.7). Idle timeout 300000ms.
+[2026-12-03T13:06:42.947Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-03T13:06:42.954Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-03T13:12:19.250Z] [CodeGraph MCP] Auto-synced 1 file(s) in 3469ms
+[2026-12-03T13:12:33.102Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1697ms
+[2026-12-03T13:12:45.568Z] [CodeGraph MCP] Auto-synced 7 file(s) in 1756ms
+[2026-12-03T13:14:20.436Z] [CodeGraph MCP] Auto-synced 2 file(s) in 7908ms
+[2026-12-03T13:14:25.497Z] [CodeGraph MCP] Auto-synced 1 file(s) in 4070ms
+[2026-12-03T13:16:17.673Z] [CodeGraph MCP] Auto-synced 1 file(s) in 8336ms
+[2026-12-03T13:17:43.765Z] [CodeGraph MCP] Auto-synced 1 file(s) in 8153ms
+[2026-12-03T13:19:36.051Z] [CodeGraph MCP] Auto-synced 1 file(s) in 4486ms
+[2026-12-03T13:20:50.658Z] [CodeGraph MCP] Auto-synced 3 file(s) in 23165ms
+[2026-12-03T13:23:09.326Z] [CodeGraph MCP] Auto-synced 2 file(s) in 4980ms
+[2026-12-03T13:24:31.849Z] [CodeGraph MCP] Auto-synced 1 file(s) in 10412ms
+[2026-12-03T13:28:39.474Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 71880, v1.6.7). Idle timeout 300000ms.
+[2026-12-03T13:28:55.336Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-03T13:28:55.348Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-03T13:32:18.852Z] [CodeGraph MCP] Auto-synced 2 file(s) in 9484ms
+[2026-12-03T13:32:35.964Z] [CodeGraph MCP] Auto-synced 1 file(s) in 4677ms
+[2026-12-03T13:33:08.129Z] [CodeGraph MCP] Auto-synced 1 file(s) in 3276ms
+[2026-12-03T13:34:09.336Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 39860, v1.6.7). Idle timeout 300000ms.
+[2026-12-03T13:34:25.629Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-03T13:34:25.636Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-03T13:35:19.436Z] [CodeGraph MCP] Auto-synced 1 file(s) in 6806ms
+[2026-12-03T14:03:07.319Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 54048, v1.6.7). Idle timeout 300000ms.
+[2026-12-03T14:03:08.964Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-03T14:03:08.968Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-03T14:03:30.608Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2339ms
+[2026-12-03T14:03:53.382Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1325ms
+[2026-12-03T14:04:51.526Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1814ms
+[2026-12-03T14:04:55.437Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1926ms
+[2026-12-03T14:05:35.940Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2500ms
+[2026-12-03T14:06:28.410Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2156ms
+[2026-12-03T14:06:56.140Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1462ms
+[2026-12-03T14:07:11.074Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1406ms
+[2026-12-03T14:07:19.211Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1895ms
+[2026-12-03T14:07:23.997Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1450ms
+[2026-12-03T14:08:01.892Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1298ms
+[2026-12-03T14:08:14.205Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1277ms
+[2026-12-03T14:08:26.802Z] [CodeGraph MCP] Auto-synced 2 file(s) in 1506ms
+[2026-12-03T14:09:15.167Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2774ms
+[2026-12-03T14:14:04.785Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 15468, v1.6.7). Idle timeout 300000ms.
+[2026-12-03T14:14:05.904Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-03T14:14:05.908Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-03T14:16:34.900Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2130ms
+[2026-12-03T14:17:21.100Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1748ms
+[2026-12-03T14:17:55.017Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2062ms
+[2026-12-03T14:18:08.012Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1167ms
+[2026-12-03T14:18:30.412Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1103ms
+[2026-12-03T14:19:31.468Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2676ms
+[2026-12-03T14:20:25.592Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2009ms
+[2026-12-03T14:21:32.919Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2149ms
+[2026-12-03T14:21:40.142Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1215ms
+[2026-12-03T14:22:39.942Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1903ms
+[2026-12-03T14:22:49.962Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1121ms
+[2026-12-03T14:23:16.977Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1175ms
+[2026-12-03T14:23:28.232Z] [CodeGraph MCP] Auto-synced 2 file(s) in 1816ms
+[2026-12-03T14:24:03.481Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2156ms
+[2026-12-03T14:24:24.586Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1581ms
+[2026-12-03T14:25:25.243Z] [CodeGraph MCP] Auto-synced 1 file(s) in 6642ms
+[2026-12-03T14:26:31.185Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2174ms
+[2026-12-03T14:27:23.710Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2106ms
+[2026-12-03T14:33:43.316Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 26640, v1.6.7). Idle timeout 300000ms.
+[2026-12-03T14:33:54.862Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-03T14:33:54.865Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-03T14:34:01.541Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1976ms
+[2026-12-03T14:34:35.479Z] [CodeGraph MCP] Auto-synced 1 file(s) in 3829ms
+[2026-12-03T17:09:23.157Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 42408, v1.6.7). Idle timeout 300000ms.
+[2026-12-03T17:09:29.264Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 69676, v1.6.7). Idle timeout 300000ms.
+[2026-12-03T17:09:39.067Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 16828, v1.6.7). Idle timeout 300000ms.
+[2026-12-03T17:09:40.672Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-03T17:09:40.678Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-04T17:44:34.685Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 42824, v1.6.7). Idle timeout 300000ms.
+[2026-12-04T17:44:43.243Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-04T17:44:43.247Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-04T17:45:58.408Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2001ms
+[2026-12-04T17:46:34.922Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1219ms
+[2026-12-04T17:47:00.764Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1168ms
+[2026-12-04T18:25:50.552Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 27040, v1.6.7). Idle timeout 300000ms.
+[2026-12-04T18:25:56.082Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-04T18:25:56.087Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-04T18:53:44.088Z] [CodeGraph MCP] Auto-synced 5 file(s) in 2871ms
+[2026-12-04T19:20:07.531Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2242ms
+[2026-12-04T19:20:22.408Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1350ms
+[2026-12-04T19:20:50.248Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1268ms
+[2026-12-04T19:21:00.964Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1503ms
+[2026-12-04T19:21:52.844Z] [CodeGraph MCP] Auto-synced 2 file(s) in 1542ms
+[2026-12-04T19:22:03.913Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1192ms
+[2026-12-04T20:06:37.536Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 20932, v1.6.7). Idle timeout 300000ms.
+[2026-12-04T20:06:59.469Z] [CodeGraph daemon] Could not acquire the daemon lock; exiting.
+[2026-12-04T20:07:05.685Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-04T20:07:05.698Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-04T20:07:09.004Z] [CodeGraph daemon] Another daemon (pid 20932) already holds the lock; exiting.
+[2026-12-04T20:27:15.809Z] [CodeGraph MCP] Auto-synced 1 file(s) in 3370ms
+[2026-12-04T20:28:05.121Z] [CodeGraph MCP] Auto-synced 4 file(s) in 2833ms
+[2026-12-04T20:28:34.152Z] [CodeGraph MCP] Auto-synced 1 file(s) in 3203ms
+[2026-12-04T20:28:41.990Z] [CodeGraph MCP] Auto-synced 6 file(s) in 3480ms
+[2026-12-04T20:54:17.529Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 40824, v1.6.7). Idle timeout 300000ms.
+[2026-12-04T20:54:38.393Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-04T20:54:38.399Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-04T20:54:41.955Z] [CodeGraph daemon] Could not acquire the daemon lock; exiting.
+[2026-12-04T20:55:00.368Z] [CodeGraph MCP] Auto-synced 6 file(s) in 5301ms
+[2026-12-05T12:32:01.685Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 51080, v1.6.7). Idle timeout 300000ms.
+[2026-12-05T12:32:46.243Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-05T12:32:46.349Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-07T19:54:26.918Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 19660, v1.6.7). Idle timeout 300000ms.
+[2026-12-07T19:54:46.782Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 15632, v1.6.7). Idle timeout 300000ms.
+[2026-12-07T19:54:48.714Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-07T19:54:48.720Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-07T19:54:51.229Z] [CodeGraph daemon] socket error: write EPIPE
+[2026-12-07T19:56:50.450Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 52564, v1.6.7). Idle timeout 300000ms.
+[2026-12-07T19:56:53.694Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-07T19:56:53.701Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-07T20:29:59.383Z] [CodeGraph MCP] Auto-synced 1 file(s) in 4170ms
+[2026-12-07T20:30:05.022Z] [CodeGraph MCP] Auto-synced 2 file(s) in 1670ms
+[2026-12-07T20:30:19.486Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1444ms
+[2026-12-07T20:31:20.877Z] [CodeGraph MCP] Auto-synced 1 file(s) in 4609ms
+[2026-12-07T20:32:03.608Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 2276, v1.6.7). Idle timeout 300000ms.
+[2026-12-07T20:32:22.728Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-07T20:32:22.846Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-07T20:43:14.647Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 19552, v1.6.7). Idle timeout 300000ms.
+[2026-12-07T20:43:16.026Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-07T20:43:16.033Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-08T12:15:22.901Z] [CodeGraph daemon] Could not acquire the daemon lock; exiting.
+[2026-12-08T12:15:33.386Z] [CodeGraph daemon] Could not acquire the daemon lock; exiting.
+[2026-12-08T12:15:48.873Z] [CodeGraph daemon] Could not acquire the daemon lock; exiting.
+[2026-12-08T12:16:14.737Z] [CodeGraph daemon] Could not acquire the daemon lock; exiting.
+[2026-12-08T12:17:00.697Z] [CodeGraph daemon] Could not acquire the daemon lock; exiting.
+[2026-12-08T12:18:26.693Z] [CodeGraph daemon] Could not acquire the daemon lock; exiting.
+[2026-12-08T12:38:44.231Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 36364, v1.6.7). Idle timeout 300000ms.
+[2026-12-08T12:38:52.763Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-08T12:38:52.768Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-08T12:39:46.005Z] [CodeGraph MCP] Auto-synced 1 file(s) in 6837ms
+[2026-12-08T12:40:44.916Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1965ms
+[2026-12-08T12:42:42.906Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2404ms
+[2026-12-08T12:43:16.545Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2306ms
+[2026-12-08T12:44:20.717Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2177ms
+[2026-12-08T12:44:33.582Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1297ms
+[2026-12-08T12:44:40.124Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1148ms
+[2026-12-08T12:44:47.097Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1091ms
+[2026-12-08T12:44:58.289Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1003ms
+[2026-12-08T12:45:13.721Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1008ms
+[2026-12-08T12:45:30.278Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1085ms
+[2026-12-08T12:45:54.010Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1055ms
+[2026-12-08T12:45:58.780Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1109ms
+[2026-12-08T12:46:07.537Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1124ms
+[2026-12-08T12:46:13.724Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1123ms
+[2026-12-08T12:46:25.754Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1069ms
+[2026-12-08T12:47:22.599Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1091ms
+[2026-12-08T12:47:31.682Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1337ms
+[2026-12-08T12:48:04.899Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1126ms
+[2026-12-08T12:48:41.921Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1838ms
+[2026-12-08T12:49:35.454Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1907ms
+[2026-12-08T12:49:50.118Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1819ms
+[2026-12-08T12:50:32.787Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1173ms
+[2026-12-08T12:50:58.248Z] [CodeGraph MCP] Auto-synced 5 file(s) in 2114ms
+[2026-12-08T12:51:04.707Z] [CodeGraph MCP] Auto-synced 13 file(s) in 1941ms
+[2026-12-08T12:55:59.956Z] [CodeGraph MCP] Auto-synced 5 file(s) in 3635ms
+[2026-12-08T12:56:07.602Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1611ms
+[2026-12-08T12:56:31.902Z] [CodeGraph MCP] Auto-synced 2 file(s) in 1830ms
+[2026-12-08T12:56:43.297Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1387ms
+[2026-12-08T12:56:51.459Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1742ms
+[2026-12-08T12:58:36.222Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1318ms
+[2026-12-08T13:01:30.576Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 67768, v1.6.7). Idle timeout 300000ms.
+[2026-12-08T13:01:41.718Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-08T13:01:41.727Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-08T13:09:23.385Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2449ms
+[2026-12-08T13:10:51.973Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2583ms
+[2026-12-08T13:10:56.019Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1669ms
+[2026-12-08T13:14:05.757Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2725ms
+[2026-12-08T13:14:14.301Z] [CodeGraph MCP] Auto-synced 2 file(s) in 3404ms
+[2026-12-08T13:14:28.443Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1506ms
+[2026-12-08T13:16:02.261Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1615ms
+[2026-12-08T13:17:23.523Z] [CodeGraph MCP] Auto-synced 3 file(s) in 2960ms
+[2026-12-08T13:18:27.445Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1430ms
+[2026-12-08T13:58:14.596Z] [CodeGraph MCP] Auto-synced 3 file(s) in 2242ms
+[2026-12-08T13:58:16.639Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1544ms
+[2026-12-08T13:59:13.552Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1493ms
+[2026-12-08T14:00:00.794Z] [CodeGraph MCP] Auto-synced 2 file(s) in 1601ms
+[2026-12-08T14:00:26.060Z] [CodeGraph MCP] Auto-synced 4 file(s) in 1472ms
+[2026-12-08T14:00:42.304Z] [CodeGraph MCP] Auto-synced 3 file(s) in 1488ms
+[2026-12-08T14:01:38.914Z] [CodeGraph MCP] Auto-synced 4 file(s) in 2707ms
+[2026-12-08T14:01:48.942Z] [CodeGraph MCP] Auto-synced 2 file(s) in 2622ms
+[2026-12-08T14:03:05.010Z] [CodeGraph MCP] Auto-synced 2 file(s) in 2470ms
+[2026-12-08T14:03:07.230Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1531ms
+[2026-12-08T14:03:10.926Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1611ms
+[2026-12-08T14:03:52.844Z] [CodeGraph MCP] Auto-synced 2 file(s) in 2071ms
+[2026-12-08T14:04:06.906Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1754ms
+[2026-12-08T14:24:59.947Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 63504, v1.6.7). Idle timeout 300000ms.
+[2026-12-08T14:25:10.350Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-08T14:25:10.355Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-08T14:25:11.476Z] [CodeGraph daemon] socket error: write EPIPE
+[2026-12-08T14:25:11.481Z] [CodeGraph daemon] Another daemon (pid 63504) already holds the lock; exiting.
+[2026-12-08T14:25:49.154Z] [CodeGraph MCP] Auto-synced 2 file(s) in 2503ms
+[2026-12-08T14:26:08.290Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1572ms
+[2026-12-08T14:26:17.668Z] [CodeGraph MCP] Auto-synced 3 file(s) in 1630ms
+[2026-12-08T14:26:40.723Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1879ms
+[2026-12-08T14:27:03.243Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1397ms
+[2026-12-08T14:36:54.465Z] [CodeGraph MCP] Auto-synced 1 file(s) in 3431ms
+[2026-12-08T14:37:31.738Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1723ms
+[2026-12-08T14:58:22.714Z] [CodeGraph MCP] Auto-synced 1 file(s) in 4344ms
+[2026-12-08T14:58:31.772Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1266ms
+[2026-12-08T14:58:36.886Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1242ms
+[2026-12-08T14:58:43.565Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1262ms
+[2026-12-08T14:59:08.256Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1397ms
+[2026-12-08T14:59:16.550Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1380ms
+[2026-12-08T14:59:32.555Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1258ms
+[2026-12-08T14:59:40.040Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1247ms
+[2026-12-08T15:00:11.165Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1251ms
+[2026-12-08T15:01:05.973Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1369ms
+[2026-12-08T15:01:13.498Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1452ms
+[2026-12-08T15:01:15.607Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1169ms
+[2026-12-08T15:08:19.489Z] [CodeGraph MCP] Auto-synced 5 file(s) in 2660ms
+[2026-12-08T15:08:32.212Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1327ms
+[2026-12-08T15:08:42.383Z] [CodeGraph MCP] Auto-synced 4 file(s) in 1427ms
+[2026-12-08T15:08:55.456Z] [CodeGraph MCP] Auto-synced 2 file(s) in 1547ms
+[2026-12-08T15:09:19.319Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1362ms
+[2026-12-08T15:09:25.669Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1543ms
+[2026-12-08T15:09:43.843Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1484ms
+[2026-12-08T15:10:04.005Z] [CodeGraph MCP] Auto-synced 2 file(s) in 1243ms
+[2026-12-08T15:10:10.177Z] [CodeGraph MCP] Auto-synced 2 file(s) in 1458ms
+[2026-12-08T15:11:22.277Z] [CodeGraph MCP] Auto-synced 2 file(s) in 1430ms
+[2026-12-08T16:41:24.347Z] [CodeGraph MCP] Auto-synced 3 file(s) in 4145ms
+[2026-12-08T16:48:31.223Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 41696, v1.6.7). Idle timeout 300000ms.
+[2026-12-08T16:48:51.347Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-08T16:48:51.355Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-08T17:13:04.219Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2726ms
+[2026-12-08T17:29:35.415Z] [CodeGraph MCP] Auto-synced 1 file(s) in 1836ms
+[2026-12-08T17:38:50.193Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 59316, v1.6.7). Idle timeout 300000ms.
+[2026-12-08T17:38:52.422Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-08T17:38:52.428Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-08T17:39:38.002Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 37184, v1.6.7). Idle timeout 300000ms.
+[2026-12-08T17:39:39.866Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-08T17:39:39.872Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-08T17:40:15.297Z] [CodeGraph MCP] Auto-synced 1 file(s) in 2132ms
+[2026-12-08T18:08:07.104Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 40088, v1.6.7). Idle timeout 300000ms.
+[2026-12-08T18:08:09.921Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-08T18:08:09.932Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-09T18:55:34.357Z] [CodeGraph daemon] Listening on \\.\pipe\codegraph-aa08133ac86d133d (pid 19856, v1.6.7). Idle timeout 300000ms.
+[2026-12-09T18:55:43.846Z] [CodeGraph MCP] File watcher active for c:\Users\user\Documents\Catalogo-Placetech — graph will auto-sync on changes
+[2026-12-09T18:55:43.854Z] [CodeGraph MCP] Query pool: up to 11 worker thread(s) for concurrent reads.
+[2026-12-09T18:55:45.680Z] [CodeGraph daemon] Another daemon (pid 19856) already holds the lock; exiting.

@@ -1,0 +1,46 @@
+﻿
+CodeGraph Status
+
+Project: C:\Users\user\Documents\Catalogo-Placetech
+
+Index Statistics:
+  Files:     232
+  Nodes:     2.108
+  Edges:     4.913
+  DB Size:   8.21 MB
+  WAL Size:  7.49 MB
+  Backend:   node:sqlite - built-in (full WAL)
+  Journal:   wal
+
+Nodes by Kind:
+  function        737
+  constant        506
+  import          375
+  file            213
+  variable        124
+  route           103
+  method          31
+  class           8
+  field           5
+  namespace       3
+  struct          2
+  property        1
+
+Files by Language:
+  javascript      153  (148 with symbols)
+  jsx             36
+  yaml            17
+  python          14
+  swift           6
+  java            3
+  properties      2
+  xml             1
+
+Pending Changes:
+  Added:     1 files
+  Modified:  2 files
+[i] Run "codegraph sync" to update the index
+
+[!] Frameworks changed since the last full index (added swiftui, uikit); files indexed before then were read without the change.
+[i] Run "codegraph index" to re-index every file with them
+

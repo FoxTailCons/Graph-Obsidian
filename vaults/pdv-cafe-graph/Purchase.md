@@ -1,0 +1,17 @@
+---
+source_file: "back-end/test/financeRegression.test.js"
+type: "code"
+community: "Community 12"
+location: "L8"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_12
+---
+
+# Purchase
+
+## Connections
+- [[financeRegression.test.js]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_12

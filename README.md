@@ -1087,13 +1087,15 @@ Excluídos: `daemon.pid` e `writer.pid` (processos efêmeros).
 
 ### D.1 Grafos que alimentam o PR de hoje (vaults no Obsidian `Brain`)
 
-| Vault | Notas `.md` | Manifesto commitado | Grafo `graph.json` |
-|---|---:|---|---|
-| `ERPConstrutora-graph` (ConstruERP) | 567 | `data/obsidian-exports/ERPConstrutora-graph.manifest.json` (737 entradas) | não preservado em disco; regenerar com `graphify <repositorio> --obsidian` |
-| `pdv-cafe-graph` (PDV Café) | 1.244 | `data/obsidian-exports/pdv-cafe-graph.manifest.json` (2.044 entradas) | `data/graphify/PDV-Cafe/graph.json` (2,12 MB) |
-| `Restaurante-PDV-graph` | 579 | `data/obsidian-exports/Restaurante-PDV-graph.manifest.json` (949 entradas) | não preservado em disco; mesmo comando de regeneração |
+| Vault | Notas `.md` | Canvas | Conteúdo commitado |
+|---|---:|:---:|---|
+| `ERPConstrutora-graph` (ConstruERP) | 567 | 1 | `vaults/ERPConstrutora-graph/` (notas + `graph.canvas`); manifesto de export (737 entradas) em `data/obsidian-exports/` |
+| `pdv-cafe-graph` (PDV Café) | 1.244 | 1 | `vaults/pdv-cafe-graph/`; `data/graphify/PDV-Cafe/graph.json` (2,12 MB); manifesto (2.044 entradas) |
+| `Restaurante-PDV-graph` | 579 | 1 | `vaults/Restaurante-PDV-graph/`; manifesto (949 entradas) |
 
-Uso: abrir o vault no Obsidian (Graph view / `graph.canvas`) ou consultar o grafo no terminal com `graphify query "<pergunta>"`, `graphify path "A" "B"` e `graphify explain "<simbolo>"`.
+Observação: a pasta `.obsidian/` (estado local da interface e cache) não foi copiada; todas as notas `.md` e o `graph.canvas` de cada vault estão versionados em `vaults/`. O `graph.json` do ERPConstrutora e do Restaurante não foi preservado em disco após a exportação; para regenerar, rode `graphify <pasta-do-repositorio> --obsidian` na origem e o `graph.json` gerado pode ser commitado em `data/graphify/`.
+
+Uso: abrir o vault localmente no Obsidian (Graph view / `graph.canvas`) ou alimentar o agente com as notas e, quando existir, o `graph.json` via `graphify query "<pergunta>"`, `graphify path "A" "B"` e `graphify explain "<simbolo>"`.
 
 ### D.2 CodeGraph — índice do Catalogo-Placetech
 
