@@ -19,6 +19,8 @@
 9. [Apêndice A — Lista completa das 176 extensões](#apêndice-a--lista-completa-das-176-extensões-do-vs-code)
 10. [Apêndice B — Arquivos de dados complementares](#apêndice-b--arquivos-de-dados-complementares)
 11. [Apêndice C — Artefatos do Graphify e CodeGraph](#apêndice-c--artefatos-do-graphify-e-codegraph-enviados-em-data)
+12. [Apêndice D — Conjunto prioritário para uso imediato](#apêndice-d--conjunto-prioritário-para-uso-imediato)
+11. [Apêndice C — Artefatos do Graphify e CodeGraph](#apêndice-c--artefatos-do-graphify-e-codegraph-enviados-em-data)
 
 ---
 
@@ -1078,3 +1080,39 @@ Regra de cópia: mantidos `graph.json`, `manifest.json`, `.graphify_analysis.jso
 | `files.txt` | Saída de `codegraph files`: árvore dos 232 arquivos indexados com contagem de símbolos |
 
 Excluídos: `daemon.pid` e `writer.pid` (processos efêmeros).
+
+---
+
+## Apêndice D — Conjunto prioritário para uso imediato (10/12/2026)
+
+### D.1 Grafos que alimentam o PR de hoje (vaults no Obsidian `Brain`)
+
+| Vault | Notas `.md` | Manifesto commitado | Grafo `graph.json` |
+|---|---:|---|---|
+| `ERPConstrutora-graph` (ConstruERP) | 567 | `data/obsidian-exports/ERPConstrutora-graph.manifest.json` (737 entradas) | não preservado em disco; regenerar com `graphify <repositorio> --obsidian` |
+| `pdv-cafe-graph` (PDV Café) | 1.244 | `data/obsidian-exports/pdv-cafe-graph.manifest.json` (2.044 entradas) | `data/graphify/PDV-Cafe/graph.json` (2,12 MB) |
+| `Restaurante-PDV-graph` | 579 | `data/obsidian-exports/Restaurante-PDV-graph.manifest.json` (949 entradas) | não preservado em disco; mesmo comando de regeneração |
+
+Uso: abrir o vault no Obsidian (Graph view / `graph.canvas`) ou consultar o grafo no terminal com `graphify query "<pergunta>"`, `graphify path "A" "B"` e `graphify explain "<simbolo>"`.
+
+### D.2 CodeGraph — índice do Catalogo-Placetech
+
+- `data/codegraph/Catalogo-Placetech/codegraph.db` (8,61 MB) + WAL/SHM + `daemon.log`; `status.txt`: **232 arquivos, 2.108 nós, 4.913 arestas**; `files.txt`: árvore dos arquivos indexados.
+- Comandos no projeto: `codegraph explore "<tarefa>"`, `codegraph node <simbolo>`, `codegraph files`, `codegraph status`.
+
+### D.3 Skills selecionadas — `skills-selecionadas/`
+
+| Skill | Origem | Quando usar |
+|---|---|---|
+| `verification-before-completion` | agents | Só declarar pronto com evidência (comandos que provam o resultado) |
+| `systematic-debugging` | agents | Depuração sistemática antes de propor qualquer correção |
+| `test-driven-development` | agents | Implementar com TDD (vermelho–verde–refatorar) |
+| `writing-plans` | agents | Escrever plano multietapas antes de tocar no código |
+| `executing-plans` | agents | Executar o plano já escrito na sessão atual |
+| `grill-me` (pt-BR) | agents | Interroga o plano uma pergunta por turno antes de implementar |
+| `requesting-code-review` | agents | Pede review ao concluir feature ou mudança maior |
+| `receiving-code-review` | agents | Recebe feedback com rigor técnico, sem obediência cega |
+| `security-review` | agents | Checklist: autenticação, entrada de dados, segredos, pagamentos |
+| `brainstorming` | agents | Explora requisitos e design antes de criar algo novo |
+| `dispatching-parallel-agents` | agents | Dispara 2+ tarefas independentes sem estado compartilhado |
+| `review` | claude | Review de diff local, branch ou PR |
