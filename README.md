@@ -17,6 +17,7 @@
 7. [Referência local de versões e comandos](#7-referência-local-de-versões-e-comandos)
 8. [Fontes públicas](#8-fontes-públicas)
 9. [Apêndice A — Lista completa das 176 extensões](#apêndice-a--lista-completa-das-176-extensões-do-vs-code)
+10. [Apêndice B — Arquivos de dados complementares](#apêndice-b--arquivos-de-dados-complementares)
 
 ---
 
@@ -1032,3 +1033,15 @@ zignd.html-css-class-completion@1.20.0
 ---
 
 *Relatório gerado automaticamente a partir de varredura local (10/12/2026) e documentação pública das ferramentas. Os endereços dos repositórios e as versões podem mudar; confira nas fontes da Seção 8.*
+
+---
+
+## Apêndice B — Arquivos de dados complementares
+
+| Arquivo | Descrição |
+|---|---|
+| `vscode-extensions.txt` | Saída crua de `code --list-extensions --show-versions` (176 extensões no formato `id@versão`) |
+| `skills-inventory.csv` | Varredura de todas as raízes de skills: colunas `root`, `root_path`, `skill`, `description` (610 registros) |
+| `documents-md-inventory.csv` | Arquivos `.md` de `Documents` com `relative_path`, `bytes` e `modified` (5.872 registros; exclui `node_modules`, `.venv`, `.git`, `.codegraph` e caches de build) |
+
+> Observação: os arquivos binários dos projetos (banco SQLite do CodeGraph, `graph.json` grandes, `node_modules`, código-fonte) **não** foram enviados por conterem código e dados de negócio; os CSVs preservam apenas metadados de inventário. Se algum desses artefatos específicos precisar de upload, basta indicar a pasta/arquivo.
