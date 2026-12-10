@@ -1,0 +1,308 @@
+{
+  "communities": {
+    "0": [
+      "dotenv",
+      "firebirdsql",
+      "firetosqlite",
+      "firetosqlite_conectar_firebird",
+      "firetosqlite_listar_colunas_firebird",
+      "firetosqlite_listar_tabelas_firebird",
+      "firetosqlite_main",
+      "firetosqlite_quote_identifier",
+      "firetosqlite_rationale_47",
+      "firetosqlite_reconnect_if_needed",
+      "firetosqlite_tratar_valor",
+      "os",
+      "sqlite3",
+      "tablesproblem",
+      "tablesproblem_conectar_firebird",
+      "tablesproblem_criar_tabela_sqlite",
+      "tablesproblem_listar_colunas_firebird",
+      "tablesproblem_listar_tabelas_firebird",
+      "tablesproblem_main",
+      "tablesproblem_migrar_tabela",
+      "tablesproblem_normalizar_nome",
+      "tablesproblem_quote_identifier",
+      "tablesproblem_reconnect_if_needed",
+      "tablesproblem_tratar_valor"
+    ],
+    "1": [
+      "argparse",
+      "automacaofiscal_cnpj_valido",
+      "automacaofiscal_configurar_agendamento",
+      "automacaofiscal_executar",
+      "automacaofiscal_executar_agendado",
+      "automacaofiscal_hora_valida",
+      "automacaofiscal_ler_config",
+      "automacaofiscal_main",
+      "automacaofiscal_mes_valido",
+      "automacaofiscal_primeiro_dia_util",
+      "automacaofiscal_proximo_agendamento",
+      "automacaofiscal_rationale_76",
+      "automacaofiscal_rationale_96",
+      "automacaofiscal_xml_agendamento",
+      "automacaofiscal_xml_agendamento_add",
+      "date",
+      "datetime",
+      "json",
+      "namespace",
+      "re",
+      "subprocess"
+    ],
+    "2": [
+      "test_automacao_fiscal_fiscaltests",
+      "test_automacao_fiscal_fiscaltests_args_agendados",
+      "test_automacao_fiscal_fiscaltests_envio_exemplo",
+      "test_automacao_fiscal_fiscaltests_setup",
+      "test_automacao_fiscal_fiscaltests_test_agendado_pula_fim_de_semana_e_usa_mes_anterior_uma_vez",
+      "test_automacao_fiscal_fiscaltests_test_agendamento_nao_fixa_competencia",
+      "test_automacao_fiscal_fiscaltests_test_anexo_grande_bloqueado_antes_da_conexao",
+      "test_automacao_fiscal_fiscaltests_test_backup_gbak_sem_senha_na_linha_de_comando",
+      "test_automacao_fiscal_fiscaltests_test_backup_gbak_sem_senha_na_linha_de_comando_gbak",
+      "test_automacao_fiscal_fiscaltests_test_backup_integral_exige_destinatarios_especificos",
+      "test_automacao_fiscal_fiscaltests_test_cabecalho_email_nao_aceita_injecao",
+      "test_automacao_fiscal_fiscaltests_test_envio_destinatario_por_cnpj_e_tls",
+      "test_automacao_fiscal_fiscaltests_test_erro_agendado_registrado_sem_reenvio_automatico",
+      "test_automacao_fiscal_fiscaltests_test_hora_invalida",
+      "test_automacao_fiscal_fiscaltests_test_primeiro_dia_util_semana_sabado_domingo",
+      "test_automacao_fiscal_fiscaltests_test_proxima_execucao_horario_passado_e_virada_do_ano",
+      "test_automacao_fiscal_fiscaltests_test_simulacao_envio_nao_abre_rede",
+      "test_automacao_fiscal_fiscaltests_test_xml_agendamento_caminhos_com_espacos_e_mes_dinamico",
+      "test_automacao_fiscal_fiscaltests_test_xml_com_entidades_bloqueado"
+    ],
+    "3": [
+      "test_automacao_fiscal_fiscaltests_arquivo",
+      "test_automacao_fiscal_fiscaltests_coleta",
+      "test_automacao_fiscal_fiscaltests_test_autorizacao_fora_prazo",
+      "test_automacao_fiscal_fiscaltests_test_cli_gera_pacotes_sem_modificar_xml",
+      "test_automacao_fiscal_fiscaltests_test_decimal_e_campos_do_relatorio",
+      "test_automacao_fiscal_fiscaltests_test_decimal_invalido_nao_vira_zero",
+      "test_automacao_fiscal_fiscaltests_test_documento_de_outro_cnpj_excluido",
+      "test_automacao_fiscal_fiscaltests_test_duplicata_divergente_exige_conferencia",
+      "test_automacao_fiscal_fiscaltests_test_duplicata_so_conta_uma_nota_e_prefere_protocolo",
+      "test_automacao_fiscal_fiscaltests_test_entrada_homologacao_mes_diferente_excluidos_dos_totais",
+      "test_automacao_fiscal_fiscaltests_test_envio_bloqueado_quando_ha_pendencias",
+      "test_automacao_fiscal_fiscaltests_test_falha_backup_nao_impede_xml_e_retorna_pendencia",
+      "test_automacao_fiscal_fiscaltests_test_ibpt_ausente_nao_inventado",
+      "test_automacao_fiscal_fiscaltests_test_quadro_somatorias_seis_campos_com_totais_separados",
+      "test_automacao_fiscal_fiscaltests_test_xml_invalido_preservado_com_erro",
+      "test_automacao_fiscal_fiscaltests_test_xml_sem_protocolo_pendente",
+      "test_automacao_fiscal_xml_nota"
+    ],
+    "4": [
+      "automacaofiscal",
+      "automacaofiscal_enderecos_email",
+      "automacaofiscal_enviar_pacotes",
+      "automacaofiscal_enviar_pacotes_salvar",
+      "automacaofiscal_planejar_envio",
+      "automacaofiscal_rationale_3",
+      "dataclasses",
+      "email_headerregistry",
+      "email_message",
+      "email_utils",
+      "smtplib",
+      "ssl",
+      "sys",
+      "typing",
+      "xml_sax_saxutils"
+    ],
+    "5": [
+      "any",
+      "automacaofiscal_avisar",
+      "automacaofiscal_carregar_xml",
+      "automacaofiscal_coletar_cliente",
+      "automacaofiscal_ler_cancelamentos",
+      "automacaofiscal_ler_notas",
+      "automacaofiscal_rationale_376",
+      "automacaofiscal_texto",
+      "automacaofiscal_valor_xml",
+      "decimal"
+    ],
+    "6": [
+      "contextlib",
+      "io",
+      "pathlib",
+      "tempfile",
+      "test_automacao_fiscal",
+      "test_automacao_fiscal_rationale_1",
+      "types",
+      "unittest",
+      "unittest_mock",
+      "xml_etree"
+    ],
+    "7": [
+      "automacaofiscal_escrever_csv",
+      "automacaofiscal_linhas_totalizadores",
+      "automacaofiscal_moeda",
+      "automacaofiscal_nota",
+      "automacaofiscal_rationale_627",
+      "automacaofiscal_salvar_cliente",
+      "automacaofiscal_totais",
+      "csv"
+    ],
+    "8": [
+      "automacaofiscal_backup_firebird",
+      "automacaofiscal_detectar_gbak",
+      "automacaofiscal_relativo",
+      "getpass",
+      "path",
+      "shutil"
+    ],
+    "9": [
+      "automacaofiscal_gerar_pdf",
+      "automacaofiscal_gerar_pdf_cabecalho",
+      "automacaofiscal_gerar_pdf_init",
+      "automacaofiscal_gerar_pdf_save",
+      "automacaofiscal_gerar_pdf_showpage",
+      "calendar"
+    ],
+    "10": [
+      "test_automacao_fiscal_chave",
+      "test_automacao_fiscal_fiscaltests_test_cancelamento_por_substituicao",
+      "test_automacao_fiscal_fiscaltests_test_evento_em_outro_mes_e_cancelamento_tardio",
+      "test_automacao_fiscal_fiscaltests_test_pacote_integral_e_pdf_multipagina",
+      "test_automacao_fiscal_fiscaltests_test_pedido_rejeitado_carta_correcao_e_homologacao_nao_cancelam",
+      "test_automacao_fiscal_xml_evento"
+    ],
+    "11": [
+      "automacaofiscal_rationale_450",
+      "automacaofiscal_zipar",
+      "hashlib",
+      "zipfile"
+    ],
+    "12": [
+      "instalar_automacaofiscal",
+      "instalar_automacaofiscal_find_pythoncompativel",
+      "instalar_automacaofiscal_get_pythoncompativel",
+      "instalar_automacaofiscal_install_pythonoficial"
+    ]
+  },
+  "cohesion": {
+    "0": 0.18115942028985507,
+    "1": 0.19523809523809524,
+    "2": 0.14035087719298245,
+    "3": 0.22058823529411764,
+    "4": 0.17142857142857143,
+    "5": 0.35555555555555557,
+    "6": 0.2,
+    "7": 0.42857142857142855,
+    "8": 0.5333333333333333,
+    "9": 0.4,
+    "10": 0.4666666666666667,
+    "11": 0.5,
+    "12": 0.8333333333333334
+  },
+  "gods": [
+    {
+      "id": "test_automacao_fiscal_fiscaltests",
+      "label": "FiscalTests",
+      "degree": 38
+    },
+    {
+      "id": "test_automacao_fiscal_xml_nota",
+      "label": "xml_nota()",
+      "degree": 18
+    },
+    {
+      "id": "automacaofiscal_executar",
+      "label": "executar()",
+      "degree": 14
+    },
+    {
+      "id": "automacaofiscal_configurar_agendamento",
+      "label": "configurar_agendamento()",
+      "degree": 12
+    },
+    {
+      "id": "automacaofiscal_coletar_cliente",
+      "label": "coletar_cliente()",
+      "degree": 11
+    },
+    {
+      "id": "automacaofiscal_gerar_pdf",
+      "label": "gerar_pdf()",
+      "degree": 11
+    },
+    {
+      "id": "automacaofiscal_salvar_cliente",
+      "label": "salvar_cliente()",
+      "degree": 11
+    },
+    {
+      "id": "automacaofiscal_xml_agendamento",
+      "label": "xml_agendamento()",
+      "degree": 10
+    },
+    {
+      "id": "automacaofiscal_executar_agendado",
+      "label": "executar_agendado()",
+      "degree": 10
+    },
+    {
+      "id": "automacaofiscal_backup_firebird",
+      "label": "backup_firebird()",
+      "degree": 10
+    }
+  ],
+  "surprises": [
+    {
+      "source": "xml_agendamento()",
+      "target": "relativo()",
+      "source_files": [
+        "AutomacaoFiscal.py",
+        "AutomacaoFiscal.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 1 \u2192 community 8"
+    },
+    {
+      "source": "coletar_cliente()",
+      "target": "Path",
+      "source_files": [
+        "AutomacaoFiscal.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 8 \u2192 community 5"
+    },
+    {
+      "source": "enviar_pacotes()",
+      "target": "Path",
+      "source_files": [
+        "AutomacaoFiscal.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 8 \u2192 community 4"
+    },
+    {
+      "source": "escrever_csv()",
+      "target": "Path",
+      "source_files": [
+        "AutomacaoFiscal.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 8 \u2192 community 7"
+    },
+    {
+      "source": "gerar_pdf()",
+      "target": "Path",
+      "source_files": [
+        "AutomacaoFiscal.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 8 \u2192 community 9"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

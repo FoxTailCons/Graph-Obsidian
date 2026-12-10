@@ -1,0 +1,132 @@
+{
+  "communities": {
+    "0": [
+      "index",
+      "index_app",
+      "index_authenticateapikey",
+      "index_cors",
+      "index_dbconfig",
+      "index_executarquery",
+      "index_express",
+      "index_firebird",
+      "index_helmet",
+      "index_morgan",
+      "ref_morgan",
+      "ref_node_firebird"
+    ],
+    "1": [
+      "package",
+      "package_description",
+      "package_main",
+      "package_name",
+      "package_version",
+      "ref_cors",
+      "ref_dotenv",
+      "ref_express",
+      "ref_helmet",
+      "ref_node_cron",
+      "ref_node_firebird_driver_wire"
+    ],
+    "2": [
+      "ref_fs",
+      "ref_path",
+      "sync",
+      "sync_config",
+      "sync_exec",
+      "sync_exibirstatus",
+      "sync_fs",
+      "sync_path",
+      "sync_sincronizar",
+      "sync_validarconfiguracao"
+    ],
+    "3": [
+      "package_dependencies",
+      "package_dependencies_cors",
+      "package_dependencies_dotenv",
+      "package_dependencies_express",
+      "package_dependencies_helmet",
+      "package_dependencies_morgan",
+      "package_dependencies_node_cron",
+      "package_dependencies_node_firebird_driver_wire"
+    ],
+    "4": [
+      "package_scripts",
+      "package_scripts_dev",
+      "package_scripts_start",
+      "package_scripts_start_all",
+      "package_scripts_sync"
+    ],
+    "5": [
+      "ref_child_process",
+      "start_all",
+      "start_all_api",
+      "start_all_spawn",
+      "start_all_sync"
+    ]
+  },
+  "cohesion": {
+    "0": 0.16666666666666666,
+    "1": 0.18181818181818182,
+    "2": 0.2,
+    "3": 0.25,
+    "4": 0.4,
+    "5": 0.4
+  },
+  "gods": [
+    {
+      "id": "package_scripts",
+      "label": "scripts",
+      "degree": 5
+    },
+    {
+      "id": "ref_cors",
+      "label": "cors",
+      "degree": 2
+    },
+    {
+      "id": "ref_express",
+      "label": "express",
+      "degree": 2
+    },
+    {
+      "id": "ref_helmet",
+      "label": "helmet",
+      "degree": 2
+    },
+    {
+      "id": "ref_morgan",
+      "label": "morgan",
+      "degree": 2
+    },
+    {
+      "id": "index_express",
+      "label": "express",
+      "degree": 1
+    },
+    {
+      "id": "index_cors",
+      "label": "cors",
+      "degree": 1
+    },
+    {
+      "id": "index_helmet",
+      "label": "helmet",
+      "degree": 1
+    },
+    {
+      "id": "index_morgan",
+      "label": "morgan",
+      "degree": 1
+    },
+    {
+      "id": "index_firebird",
+      "label": "Firebird",
+      "degree": 1
+    }
+  ],
+  "surprises": [],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

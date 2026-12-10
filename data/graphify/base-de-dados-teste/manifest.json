@@ -1,0 +1,44 @@
+{
+  "AutomacaoFiscal.py": {
+    "mtime": 1790882350.5806866,
+    "seen": 1791635543.987767,
+    "ast_hash": "8c884543b5c64454a16c34eeda57f8a2",
+    "semantic_hash": "8c884543b5c64454a16c34eeda57f8a2"
+  },
+  "FireToSqLite.py": {
+    "mtime": 1787333654.8099122,
+    "seen": 1791635543.9877732,
+    "ast_hash": "507846a2035147f45402775d38ada26a",
+    "semantic_hash": "507846a2035147f45402775d38ada26a"
+  },
+  "Instalar_AutomacaoFiscal.ps1": {
+    "mtime": 1790881239.7406857,
+    "seen": 1791635543.987776,
+    "ast_hash": "7eea5546614b082b8b164b793eeee366",
+    "semantic_hash": "7eea5546614b082b8b164b793eeee366"
+  },
+  "automacao_fiscal.config.exemplo.json": {
+    "mtime": 1790880689.123527,
+    "seen": 1791635543.9877775,
+    "ast_hash": "43e58aa05bace3bd5126a9fe3b17761c",
+    "semantic_hash": "43e58aa05bace3bd5126a9fe3b17761c"
+  },
+  "firebird-schema.json": {
+    "mtime": 1787587819.3075962,
+    "seen": 1791635543.9877791,
+    "ast_hash": "c9db96db5a7a07c9c9f9ffaada71dee2",
+    "semantic_hash": "c9db96db5a7a07c9c9f9ffaada71dee2"
+  },
+  "tablesProblem.py": {
+    "mtime": 1787334461.999182,
+    "seen": 1791635543.9877806,
+    "ast_hash": "5cc2e966da253b29314ae9df5ce4030b",
+    "semantic_hash": "5cc2e966da253b29314ae9df5ce4030b"
+  },
+  "test_automacao_fiscal.py": {
+    "mtime": 1790881160.691931,
+    "seen": 1791635543.9877825,
+    "ast_hash": "cb1403edf275dbe21055e30e97c095b7",
+    "semantic_hash": "cb1403edf275dbe21055e30e97c095b7"
+  }
+}

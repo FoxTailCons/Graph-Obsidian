@@ -18,6 +18,7 @@
 8. [Fontes públicas](#8-fontes-públicas)
 9. [Apêndice A — Lista completa das 176 extensões](#apêndice-a--lista-completa-das-176-extensões-do-vs-code)
 10. [Apêndice B — Arquivos de dados complementares](#apêndice-b--arquivos-de-dados-complementares)
+11. [Apêndice C — Artefatos do Graphify e CodeGraph](#apêndice-c--artefatos-do-graphify-e-codegraph-enviados-em-data)
 
 ---
 
@@ -1045,3 +1046,35 @@ zignd.html-css-class-completion@1.20.0
 | `documents-md-inventory.csv` | Arquivos `.md` de `Documents` com `relative_path`, `bytes` e `modified` (5.872 registros; exclui `node_modules`, `.venv`, `.git`, `.codegraph` e caches de build) |
 
 > Observação: os arquivos binários dos projetos (banco SQLite do CodeGraph, `graph.json` grandes, `node_modules`, código-fonte) **não** foram enviados por conterem código e dados de negócio; os CSVs preservam apenas metadados de inventário. Se algum desses artefatos específicos precisar de upload, basta indicar a pasta/arquivo.
+
+---
+
+## Apêndice C — Artefatos do Graphify e CodeGraph (enviados em `data/`)
+
+### C.1 Graphify — `data/graphify/<projeto>/`
+
+| Projeto | Origem local | Conteúdo mantido | Tamanho |
+|---|---|---|---:|
+| `api-firebird` | `Documents\api-firebird\graphify-out` | `graph.json`, `manifest.json`, `.graphify_analysis.json` | 0,03 MB |
+| `base-de-dados-teste` | `Documents\base de dados de teste\graphify-out` | `graph.json`, `manifest.json`, `.graphify_analysis.json` | 0,18 MB |
+| `PDV-Cafe` | `Documents\PDV-Cafe\graphify-out` | `graph.json`, `manifest.json`, `.graphify_analysis.json` | 2,18 MB |
+| `PDV-Generico` | `Documents\Pessoal\PDV-Generico\graphify-out` | `graph.json`, `manifest.json`, `.graphify_analysis.json` | 2,12 MB |
+| `PDV-Simples` | `Documents\Pessoal\PDV-Simples\graphify-out` | `graph.json`, `manifest.json`, `.graphify_analysis.json` | 0,24 MB |
+| `brain-core` | `Documents\Brain\core\graphify-out` | `graph.json` | 2,46 MB |
+| `gstack-graph` | `Brain\05-Projetos\gstack-graph\source\graphify-out` | `graph.json` (36,9 MB), `graph.html`, `GRAPH_REPORT.md`, `manifest.json`, `.graphify_analysis.json`, `.graphify_build.json` | 39,31 MB |
+| `meucaminho-graph` | `Brain\05-Projetos\MeuCaminho-graph\source\graphify-out` | `graph.json`, `graph.html`, `GRAPH_REPORT.md` | 0,81 MB |
+
+Regra de cópia: mantidos `graph.json`, `manifest.json`, `.graphify_analysis.json`, `.graphify_build.json`, `graph.html` e `GRAPH_REPORT.md`; **excluídos** `cache/` (cache AST por arquivo), `.graphify_partition_cache.json`, arquivos `.gfy-*.tmp` e marcadores `.pid` — todos regeneráveis por `graphify --update`.
+
+### C.2 CodeGraph — `data/codegraph/Catalogo-Placetech/`
+
+| Arquivo | Descrição |
+|---|---|
+| `codegraph.db` | Banco SQLite principal (8,61 MB) |
+| `codegraph.db-wal` | Write-ahead log do SQLite (7,85 MB) |
+| `codegraph.db-shm` | Shared memory do SQLite (32 KB) |
+| `daemon.log` | Log do daemon de sincronização automática |
+| `status.txt` | Saída de `codegraph status`: **232 arquivos, 2.108 nós, 4.913 arestas**; backend `node:sqlite`, journal `wal`; tipos: 737 funções, 506 constantes, 375 imports, 213 arquivos, 124 variáveis, 103 rotas, 31 métodos, 8 classes, 5 campos, 3 namespaces |
+| `files.txt` | Saída de `codegraph files`: árvore dos 232 arquivos indexados com contagem de símbolos |
+
+Excluídos: `daemon.pid` e `writer.pid` (processos efêmeros).
